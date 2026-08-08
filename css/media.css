@@ -39,7 +39,7 @@
 @media (max-width: 640px) {
   :root {
     --scene-overscan: 18px;
-    --grid-gap: 12px;
+    --grid-gap: 14px;
     --tile-space: clamp(24px, 8vw, 34px);
   }
 
