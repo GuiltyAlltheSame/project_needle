@@ -1,56 +1,31 @@
 <!doctype html>
-<html lang="ru">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta
-      name="description"
-      content="Стартовая страница мастерской ручной работы."
-    >
-    <title>Needle — handmade studio</title>
-
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/media.css">
-  </head>
-  <body>
-    <main class="home" aria-label="Основные разделы">
-      <video
-        class="background-video"
-        autoplay
-        muted
-        loop
-        playsinline
-        preload="metadata"
-        aria-hidden="true"
-      >
-        <source src="assets/images/waves-optimized.mp4" type="video/mp4">
-      </video>
-
-      <nav class="tile-grid" aria-label="Навигация по сайту">
-        <a class="tile tile--collection" href="#">
-          <div class="tile__float">
-            <span class="tile__title">Collection</span>
-          </div>
-        </a>
-
-        <a class="tile tile--custom" href="#">
-          <div class="tile__float">
-            <span class="tile__title">Custom</span>
-          </div>
-        </a>
-
-        <a class="tile tile--available" href="#">
-          <div class="tile__float">
-            <span class="tile__title">Available</span>
-          </div>
-        </a>
-
-        <a class="tile tile--about" href="#">
-          <div class="tile__float">
-            <span class="tile__title">About</span>
-          </div>
-        </a>
-      </nav>
-    </main>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cozy &amp; Cursed</title>
+  <link rel="icon" href="assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="./" aria-current="page">Cozy &amp; Cursed</a>
+  </header>
+  <main class="home">
+    <div class="home-intro">
+      <h1>Cozy &amp; Cursed</h1>
+      <p>A workshop for knitted, crocheted and tatted pieces.</p>
+    </div>
+    <nav class="home-doors" aria-label="Explore the workshop">
+      <a class="home-door" href="shop.html">
+        <span class="door-name">Shop</span>
+        <span>Explore the storefront</span>
+      </a>
+      <a class="home-door" href="atelier.html">
+        <span class="door-name">Custom Orders</span>
+        <span>Step into The Atelier</span>
+      </a>
+    </nav>
+  </main>
+</body>
 </html>
